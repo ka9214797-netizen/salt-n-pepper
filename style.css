@@ -1,0 +1,1350 @@
+@font-face {
+    font-family: font;
+    src: url(fonts/futurak.ttf);
+}
+@font-face {
+    font-family: poppin;
+    src: url(fonts/Poppins-ExtraLight.ttf);
+}
+@font-face {
+    font-family: pop;
+    src: url(fonts/Poppins-Black.ttf);
+}
+@font-face {
+    font-family: pac;
+    src: url(fonts/Merriweather-VariableFont_opsz\,wdth\,wght.ttf);
+}
+@font-face {
+    font-family: ping;
+    src: url(fonts/Poppins-Thin.ttf);
+}
+@font-face {
+    font-family: tong;
+    src: url(fonts/NotoSerifGeorgian_ExtraCondensed-Thin.ttf);
+}
+body{
+background-color: black;
+}
+h1{
+    color: white;
+    text-align: center;
+font-size: 60px;
+}
+.dog{
+         font-family: font;
+         font-size: 70px;
+}
+    display: inline;
+    margin-left: 200px;
+    margin-right: 0 auto;
+    margin-top: 0px;
+ 
+img{
+    margin-left: 50px;
+
+}
+
+.content{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    display: inline;
+    /* display: flex; */
+    
+}
+ /*.logo{
+    margin: 0 auto;
+    display: inline;
+
+ }
+.content{
+    color: white;
+    align-items: center;
+    justify-content: center; 
+    text-align: center;
+    display: inline;
+    text-decoration: none;
+}
+.btn{
+    color: red;
+
+}*/
+
+
+
+header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 50px;
+}
+
+.content {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.content li {
+    color: white;
+    cursor: pointer;
+}
+
+.btn {
+    background: none;
+    border: 1px solid rgb(244, 243, 243);
+    color: rgb(252, 249, 249);
+    padding: 15px 25px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.btn2{
+    background-color: red;
+    outline: none;
+    border:1px solid rgb(247, 246, 246)(200, 188, 188);
+    color: white;
+    padding: 5px 6px;
+    border-radius: 20px;  
+    cursor: pointer;
+}
+.red{
+    color: red;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+/* .btn3{
+background-color: azure;
+} */
+h4{
+justify-content: center;
+    color: grey;
+    text-align: center;
+    margin-top: -30px;
+}
+.whing{
+    width: 200px;
+    height: 100px;
+    background-color: white;
+    margin-left: 360px;
+    margin-top: 50px;
+}
+.salt{
+    margin-top: 10px;
+    margin-left: 25px;
+      width: 150px;
+height: 80px;
+}
+
+/* .salt{
+    display: inline;
+    background-color: white;
+    width: 250px;
+height: 150px;
+margin-left: 190px;
+margin-right: 20px;
+
+} */
+ .whig{
+   width: 200px;
+    height: 100px;
+    background-color: white;
+    margin-left: 590px;
+ margin-top: -100px; }
+.and{
+   margin-top: 16px;
+    margin-left: 30px;
+        width: 150px;
+height: 80px;
+}
+/* .and{
+    background-color: white;
+    display: inline;
+    background-color: white;
+  width: 250px;
+height: 150px;
+margin-right: 20px;
+} */
+
+.won{
+ width: 200px;
+    height: 100px;
+    background-color: white;
+    margin-left: 820px;
+    margin-top: -100px;
+}
+.andd{
+    margin-top: 16px;
+    margin-left: 25px;
+      width: 150px;
+height: 80px;
+}
+/* .andd{
+ background-color: white;
+    display: inline;
+    background-color: white;
+  width: 250px;
+height: 150px;
+margin-right: 20px;
+
+} */
+/* .andf{
+ background-color: white;
+    display: inline;
+    background-color: white;
+  width: 250px;
+height: 150px;
+margin-right: 20px;
+
+} */
+.wong{
+   width: 200px;
+    height: 100px;
+    background-color: white;
+    margin-left: 1050px;
+    margin-top: -100px;
+}
+.andf{
+    margin-top: 13px;
+    margin-left: 25px;
+      width: 150px;
+height: 70px;
+
+}
+/* buttons */
+.papper{
+    margin-top: 30px;
+    margin-left: 400px;
+    background-color: black;
+border-radius: 45px;
+color: white;
+padding: 15px 14px;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    border: 1px solid #777;
+
+}
+.paper{
+      margin-top: 30px;
+    margin-left: 110px;
+    background-color: black;
+border-radius: 45px;
+color: white;
+padding: 15px 14px;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    border: 1px solid #777;
+}
+.restraunt{
+    margin-left: 87px;
+    border-radius: 45px;
+    color: white;
+    background-color: black;
+    font-size: 18px;
+    padding: 15px 20px;
+    border: 1px solid #777;
+
+}
+.signature{
+margin-left: 80px;
+border-radius: 45px;
+bottom: 50px;
+padding: 15px 20px;
+color: white;
+background-color: black;
+font-size: 18px;
+    border: 1px solid #777;
+
+}
+.cat{
+    font-family: font;
+    font-size: 60px;
+}
+.heading{
+color: red;
+font-size: 100%;
+margin-left: 120px;
+font-family: poppin;
+}
+.none{
+    display: block;
+    color: white;
+    font-size: 45px;
+    margin: 10px;
+    margin-left: 120px;
+}
+.donkey{
+    font-size: 40px;
+    font-family: font;
+
+}
+.tiger{
+   text-align: left;
+   margin-top: 0px;
+   margin-left: 130px;
+   margin-bottom: -20px;
+}
+.tigers{
+       text-align: left;
+   margin-top: 10px;
+   margin-left: 130px;
+   margin-bottom: 50px;
+}
+.ali{
+    margin-top: px;
+    margin-left: 130px;
+    margin-bottom: 0px;
+border-radius: 30px;
+bottom: 50px;
+padding: 10px 30px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+.ahmed{
+    width: 650px;
+    height: 400px;
+    margin-left: 800px;
+    display: flex;
+    margin-top: -200px;
+}
+.headings{
+    color: red;
+font-size: 100%;
+margin-left: 800px;
+font-family: poppin;
+}
+.nones{
+     display: block;
+    color: white;
+    font-size: 45px;
+    margin: 10px;
+    margin-left: 800px;
+    margin-bottom: 50px;
+}
+
+.tigeru{
+    margin-top: -20px;
+margin-left: 270px;
+}
+.tigerss{
+margin-top: -10px;
+margin-left: 190px;
+margin-bottom: 50px;
+}
+.alis{
+    margin-right: -100px;
+    margin-left: 820px;
+    margin-bottom: 0px;
+border-radius: 30px;
+bottom: 50px;
+padding: 10px 30px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+
+}
+.complex{
+margin-left: 200px;
+display: flex;
+margin-top: -200px;
+}
+.headingss{
+ color: red;
+font-size: 100%;
+margin-left: 100px;
+font-family: poppin;
+}
+.noness{
+   display: block;
+    color: white;
+    font-size: 45px;
+    margin: 10px;
+    margin-left: 100px;
+    margin-bottom: 50px; 
+}
+.lion{
+margin-top: -10px;
+margin-left: -950px;
+margin-bottom: 50px;
+}
+.lions{
+margin-left: -1200px;
+margin-bottom: 50px;
+margin-top: -40px;
+}
+.aliss{
+     margin-right: -100px;
+    margin-left: 120px;
+    margin-bottom: 0px;
+border-radius: 30px;
+bottom: 50px;
+padding: 10px 30px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+.comples{
+    margin-left: 900px;
+display: flex;
+margin-top: -200px;
+}
+.nonesss{
+      display: block;
+    color: white;
+    font-size: 70px;
+  margin-top: 200px;
+    margin: 10px;
+    margin-left: 650px;
+    margin-bottom: 50px;  
+}
+.brake{
+    display: block;
+    color: white;
+    font-size: 50px;
+    margin: 0px;
+    margin-left: -90px;
+}
+                                            /* SARGODHA */
+.complete{
+    margin-left: 180px;
+display: flex;
+margin-top: 10px;
+width: 400px;
+height:250px;}
+.sargodha{
+    font-family: poppin;
+    color: red;
+    margin-left: 315px;
+    font-size: 100%;
+    margin-top: 10px;
+    margin-bottom: -10px;
+    display: block;
+    font-family: poppin;
+}
+.sargodha0{
+    color: white;
+margin-left: 230px;
+font-size: 30px;
+}
+.donkeys{
+      font-size: 25px;
+    font-family: font;
+}
+.sargodha2{
+    margin-left: -850px;
+    color: grey;
+margin-top: -10px;
+font-size: 13px;
+ }
+ .sargodha3{
+    margin-left: -840px;
+    color: grey;
+    margin-top: 0px;
+    font-size: 13px;
+ }
+ .alisss{
+  margin-right: -100px;
+    margin-left: 280px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+                                      /* JHELUM */
+.completee{
+        margin-left: 600px;
+display: flex;
+margin-top: -570px;
+width: 400px;
+height: 250px;
+}
+.jhelum0{
+    color: red;
+    margin-top: 10px;
+margin-bottom: 8px;
+font-family: poppin;
+}
+.jhelum1{
+    color: white;
+    margin-left: 670px;
+    margin-top: -5px;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+.donkeyss{
+font-size: 25px;
+    font-family: font;
+
+}
+.jhelum2{
+margin-top: -20px;
+ color: grey;
+ font-size: 13px;
+}
+.jhelum3{
+margin-top: 5px;
+color: gray; 
+font-size: 12px;
+}
+.alisses{
+    margin-right: -100px;
+    margin-left: 720px;
+    margin-bottom: 0px;
+    margin-top: 53px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+                                    /* FAISAL TOWN */
+.bag{
+          margin-left: 1020px;
+display: flex;
+margin-top: -502px;
+width: 400px;
+height: 250px;
+}
+.faisal0{
+    color: red;
+margin-left: 850px;
+font-family: poppin;
+margin-top: 5px;
+}
+.faisal1{
+margin-left: 1100px;
+ color: white;
+font-size: 30px;
+margin-top: -10px;
+}
+.donkeysss{
+    font-size: 25px;
+    font-family: font;
+}
+.faisal2{
+margin-left: 880px;
+margin-top: -10px;
+color: grey;
+font-size: 13px;
+}
+.faisal3{
+margin-left: 850px;
+margin-top: 10px;
+color: grey;
+font-size: 13px;
+}
+.alisssr{
+     margin-right: -100px;
+    margin-left: 1150px;
+    margin-top: 53px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+    /* margin-bottom: ; */
+}
+                               /* DHA */
+.dha{
+     margin-left: 180px;
+display: flex;
+margin-top: 50px;
+width: 400px;
+height:250px;
+
+}
+.dha0{
+color: red;
+margin-left: -800px;
+margin-top: 5px;
+font-family: poppin;
+}
+.dha1{
+     color: white;
+margin-left: 250px;
+font-size: 30px;
+margin-top: -10PX;
+}
+.dha2{
+  margin-left: -850px;
+    color: grey;
+margin-top: -10px;
+margin-bottom: 30px;
+font-size: 13px;
+}
+.dha3{
+margin-left: -840px;
+    color: grey;
+    margin-top: 40px;
+    font-size: 13px;
+}
+.dha4{
+  margin-right: -100px;
+    margin-left: 260px;
+    margin-bottom: 0px;
+    margin-top: 49px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+    /* margin-bottom: ; */
+
+}
+                             /* BAHRIA TOWN */
+.bahria{
+         margin-left: 600px;
+display: flex;
+margin-top: -515px;
+width: 400px;
+height: 250px;   
+}
+.bahria0{
+     color: red;
+    margin-top: 5px;
+margin-bottom: 8px; 
+font-family: poppin;
+}
+.bahria1{
+     color: white;
+    margin-left: 670px;
+    margin-top: -1px;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+.bahria2{
+margin-top: -35px;
+ color: grey;
+ font-size: 13px;
+}
+.bahria3{
+margin-top: 30px;
+color: gray; 
+font-size: 12px;
+}
+.bahria4{
+   margin-right: -100px;
+    margin-left: 720px;
+    margin-bottom: 0px;
+    margin-top: 53px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+                                           /* GUJAR KHAN */
+.gujar{
+      margin-left: 1020px;
+display: flex;
+margin-top: -520px;
+width: 400px;
+height: 250px;
+}
+.gujar0{
+color: red;
+margin-left: 850px;
+margin-top: 5px;
+font-family: poppin;
+}
+.gujar1{
+margin-left: 1100px;
+ color: white;
+font-size: 30px;
+margin-top: -10px;
+}
+.gujar2{
+margin-left: 880px;
+margin-top: -10px;
+color: grey;
+font-size: 13px;
+}
+.gujar3{
+margin-left: 850px;
+margin-top: 38px;
+color: grey;
+font-size: 13px;
+}
+.gujar4{
+    margin-right: -100px;
+    margin-left: 1150px;
+    margin-bottom: 0px;
+    margin-top: 53px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+    /* margin-bottom: ;    */
+}
+                                       /* LAHORE */
+.lahore{
+     margin-left: 180px;
+display: flex;
+margin-top: 50px;
+width: 400px;
+height:250px;
+
+}
+.lahore0{
+color: red;
+margin-left: -800px;
+margin-top: 5px;
+font-family: poppin;
+}
+.lahore1{
+     color: white;
+margin-left: 250px;
+font-size: 30px;
+margin-top: -10PX;
+}
+.lahore2{
+  margin-left: -850px;
+    color: grey;
+margin-top: -10px;
+margin-bottom: 30px;
+font-size: 13px;
+}
+.lahore3{
+margin-left: -840px;
+    color: grey;
+    margin-top: 40px;
+    font-size: 13px;
+}
+.lahore4{
+  margin-right: -100px;
+    margin-left: 290px;
+    margin-bottom: 0px;
+    margin-top: 49px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+    /* margin-bottom: ; */
+
+}
+                             /* GUJRAT*/
+.gujrat{
+         margin-left: 600px;
+display: flex;
+margin-top: -515px;
+width: 400px;
+height: 250px;   
+}
+.gujrat0{
+     color: red;
+    margin-top: 5px;
+margin-bottom: 8px; 
+font-family: poppin;  
+}
+.gujrat1{
+     color: white;
+    margin-left: 670px;
+    margin-top: -1px;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+.gujrat2{
+margin-top: -30px;
+ color: grey;
+ font-size: 13px;
+}
+.gujrat3{
+margin-top: 35px;
+color: gray; 
+font-size: 12px;
+}
+.gujrat4{
+   margin-right: -100px;
+    margin-left: 720px;
+     margin-bottom: -40px; 
+    margin-top: 53px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+                                   /* SAHIWAL*/
+.sahiwal{
+      margin-left: 1020px;
+display: flex;
+margin-top: -495px;
+width: 400px;
+height: 250px;
+}
+.sahiwal0{
+color: red;
+margin-left: 850px;
+font-family: poppin;
+margin-top: 5px;
+}
+.sahiwal1{
+margin-left: 1100px;
+ color: white;
+font-size: 30px;
+margin-top: -10px;
+}
+.sahiwal2{
+margin-left: 880px;
+margin-top: -10px;
+color: grey;
+font-size: 13px;
+}
+.sahiwal3{
+margin-left: 850px;
+margin-top: 38px;
+color: grey;
+font-size: 13px;
+}
+.sahiwal4{
+    margin-right: -100px;
+    margin-left: 1150px;
+    margin-bottom: 0px;
+    margin-top: 48px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+    /* margin-bottom: ; */
+   
+}
+                                     /* BUREWALA */
+.burewala{
+ width: 400px;
+height: 250px;      
+margin-left: 570PX;
+margin-top: 80px;   
+}
+.burewala0{
+     color: red;
+    margin-top: 5px;
+margin-bottom: 8px; 
+font-family: poppin;
+}
+.burewala1{
+     color: white;
+    margin-left: 670px;
+    margin-top: -1px;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+.burewala2{
+margin-top: -35px;
+ color: grey;
+ font-size: 13px;
+}
+.burewala3{
+margin-top: 30px;
+color: gray; 
+font-size: 12px;
+}
+.burewala03{
+    margin-top: 30px;
+color: gray; 
+font-size: 12px;
+}
+.burewala4{
+   margin-right: -100px;
+    margin-left: 715px;
+    margin-bottom: 0px;
+    margin-top: 35px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 25px;
+color: white;
+background-color: black;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}
+                               /* VILLAGE FRANCHISE */
+.donke{
+        font-family: font;
+font-size: 50px;
+}
+.french{
+      font-family: "Times New Roman", Times, serif;
+font-size: 50px;
+}
+  
+                                          /* GUJRANWALA */
+.gujranwala{
+    width: 770px;
+    height: 410px;
+    margin-left: 5px;
+    margin-bottom: 190px;
+}
+.gujranwala0{
+ margin-left: 180px;
+ margin-top: -500px;
+    color: red;
+    margin-bottom: 450px;
+    font-family: poppin;
+}
+.gujranwala1{
+    color: white;
+    font-size: 30px;
+    margin-left: 800px;
+    margin-top: -440px;
+
+}
+.dukan{
+font-family: font;
+font-size: 30px;
+color: white;
+}
+.gujranwala2{
+    color: grey;
+font-size: 17px;
+margin-top: 10px;
+margin-left: 600px;
+}
+.gujranwala3{
+    color: grey;
+    font-size: 15px;
+    margin-top: -10px;
+    margin-left: 270px;
+}
+.btn3{
+background-color: green;
+    outline: none;
+    border:1px solid green;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;  
+    cursor: pointer;
+    display: inline-block;
+    margin-left: 800px;
+    margin-top: 30px;
+    margin-bottom: 150px;
+    
+}
+.green{
+color: green;
+    background-color: white;
+    padding: 10px; 
+    border-radius: 50%;
+}
+ /* .gujranwala4{
+ margin-right: -100px;
+    margin-left: 810px;
+    margin-bottom: 150px;
+    margin-top: 30px;
+border-radius: 30px;
+bottom: 50px;
+padding: 15px 35px;
+color: white;
+background-color: green;
+font-size: 13px;
+    border: 1px solid white;
+    display: inline;
+}  */
+.donku{
+ font-family: font;
+ font-size: 45px;   
+}
+.dunk{ 
+    margin-top: -300px; 
+    font-size: 45px;
+}
+.ting{
+    font-size: 25px;
+}
+.white{
+    background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 180px;
+}
+.blue{
+    align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.fox{
+ font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px; 
+}
+.fol{
+    color: black;
+    margin-top: -20px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.hal{
+    color: black;
+    text-align: center;
+        font-family: tong;
+        font-size: 20px;
+
+}
+.gal{
+    color: black;
+    font-size: 17px;
+}
+.orange{
+        background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 590px;
+    margin-top: -249px;
+}
+.bluee{
+ align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.foxs{
+ font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px;   
+}
+.fols{
+    color: black;
+    margin-top: -20px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.hals{
+        color: black;
+    text-align: center;
+        font-family: tong;
+                font-size: 20px;
+
+}
+.purple{
+        background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 1004px;
+    margin-top: -249px;
+}
+.bluet{
+ align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.foxl{
+font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px; 
+}
+.foll{
+    color: black;
+    margin-top: -20px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.hall{
+        color: black;
+    text-align: center;
+        font-family: tong;
+        font-size: 20px;
+
+}
+                                           /* margin*/
+.whiteg{
+    background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 180px;
+        margin-top: 50px;
+}
+.blueg{
+    align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.foxg{
+ font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px; 
+}
+.folg{
+    color: black;
+    margin-top: -20px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.halg{
+    color: black;
+    text-align: center;
+        font-family: tong;
+                font-size: 20px;
+
+}
+.gal{
+    color: black;
+    font-size: 17px;
+}
+.orangeg{
+        background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 590px;
+    margin-top: -250px;
+}
+.blueeg{
+ align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.foxsd{
+ font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px; 
+}
+.folsd{
+    color: black;
+    margin-top: -20px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.gall{
+    font-family: pop;
+    color: black;
+    font-size: 16px;
+}
+.halsd{
+        color: black;
+    text-align: center;
+        font-family: tong;
+                font-size: 20px;
+}
+.purpleg{
+        background-color: white;
+    width: 390px;
+    height: 250px;
+    margin-left: 1004px;
+    margin-top: -250px;
+}
+.bluetg{
+ align-items: center;
+    margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.foxlf{
+font-family: poppin;
+color: red;
+margin-left: 150px;  
+margin-bottom: 40px; 
+}
+.follf{
+    color: black;
+    margin-top: -25px;
+ margin-bottom: 0px;
+     font-family: pop;
+font-size: 15px;
+}
+.hallf{
+        color: black;
+        text-align: center;
+        font-size: 20px;
+    font-family: tong;
+}
+.gon{
+    color: black;
+    font-size: 19px;
+}
+ .grey{
+    background-color:#0B0B0B;
+    
+} 
+.jimmy{
+    width: 300px;
+    height: 500px;
+    margin-left: 50px;
+    margin-top: 280px;
+    display: flex;
+    background-color: #0F0F0F; 
+}
+.jam{
+    background-color: #0F0F0F;
+    width: 150px;
+    height: ;
+    margin-top: 180px;
+    margin-left: 250px;
+}
+.cla{
+    background-color: #0F0F0F;
+    color: grey;
+    margin-left: 250px;
+}
+ .list{
+    color: grey;
+    margin-left: 600px;
+    margin-top: 800px;
+    list-style-type: none;
+} 
+#li{
+    color: white;
+    margin-left: -5px;
+    margin-top: -1045px; 
+}
+
+ #lim{
+ margin-left: 850px;
+    margin-top: -280px;
+    color: white;
+}
+.loom{
+    color: white;
+    margin-left: 850px;
+     
+}
+.lin{
+
+}
+.ban{
+    color: grey;
+        margin-left: 850px;
+
+}
+.lin{
+    color: white;
+            margin-left: 850px;
+}
+.bon{
+    color: gray;
+                margin-left: 850px;
+
+}
+.loob{
+        color: white;
+                margin-left: 850px;
+}
+.bin{
+    color: gray;
+                margin-left: 850px;
+}
+.loop{
+  color: white;
+                margin-left: 850px;
+}
+.hon{
+color: gray;
+                margin-left: 850px;
+}
+#lil{
+ margin-left: 1200px;
+    margin-top: -425px;
+    color: white;
+} 
+.but{
+background-color: red;
+  margin-left: 1200px; 
+ padding: 10px; 
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+.butt{
+background-color: red;
+ margin-left: 1200px;
+ /* border-radius: 100px; */
+  margin-left: 1250px; 
+  margin-top: -38px;
+ padding: 10px; 
+    border-radius: 50%;
+    display: flex;
+}
+.buttt{
+background-color: red;
+display: flex;
+/* border-radius: 100px;
+padding: 15px 20px;*/
+ margin-left: 1300px; 
+  margin-top: -38px; 
+ padding: 10px; 
+    border-radius: 50%;
+}
+.hunt{
+background-color: black;
+background-color: white;
+padding: 10px 29px;
+ margin-left: 1200px;
+ border: 2px solid #777; 
+  background-color: gray;
+}
+.huntt{
+background-color: white;
+ padding: 10px 23px; 
+ margin-left: 1200px;
+ margin-bottom: 200px;
+  border: 2px solid #777; 
+  background-color: gray;
+}
+.five{
+color: white;
+margin-left: -1000px;
+margin-top: 100px;
+}
+.fivee{
+color: white;
+margin-left: 900px;
+margin-top: -40px;
+}
